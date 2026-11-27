@@ -263,7 +263,7 @@ function RSVPForm({ guestName }: { guestName: string }) {
       <p className="text-[10px] md:text-xs text-stone-400 uppercase tracking-widest mb-4 md:mb-6 text-center leading-relaxed">
         Please let us know by
         <br />
-        <span className="font-bold">15th November </span>
+        <span className="font-bold">5th December </span>
       </p>
 
       <form onSubmit={submit} className="space-y-4 md:space-y-4 px-1 md:px-2">
