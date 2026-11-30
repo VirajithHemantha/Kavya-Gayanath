@@ -922,8 +922,17 @@ export default function App() {
 
                   {/* Timeline section */}
                   <div className="flex flex-col items-center mt-2 md:mt-4">
-                    <p className="text-[10px] md:text-sm uppercase tracking-[0.4em] text-sage font-bold drop-shadow-sm">5:30 PM</p>
+                    <p className="text-[10px] md:text-sm uppercase tracking-[0.4em] text-sage font-bold drop-shadow-sm">5:15 PM</p>
                     <p className="serif text-base md:text-xl italic text-sage mt-1 md:mt-2">Poruwa Ceremony</p>
+                    <a
+                      href="https://maps.app.goo.gl/GXUghDSFMYNZ2mvK8"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 md:mt-2 inline-flex items-center gap-1.5 text-[9px] md:text-xs uppercase tracking-[0.3em] font-semibold text-terra/80 hover:text-sage underline-offset-4 hover:underline transition-colors"
+                    >
+                      <MapPin size={12} className="text-sage" />
+                      at Balmoral Terrace
+                    </a>
                     <p className="text-[8px] md:text-[10px] uppercase tracking-[0.4em] text-terra/60 mt-2 md:mt-3 font-semibold">Followed by Reception</p>
                   </div>
 
